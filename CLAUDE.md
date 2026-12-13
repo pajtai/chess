@@ -9,3 +9,5 @@
 
 ## Detailed docs
 
+- [Architecture and scheduling](docs/architecture.md)
+- [Card content: sources, adding and verifying](docs/content.md)
