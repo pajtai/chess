@@ -11,3 +11,4 @@
 
 - [Architecture and scheduling](docs/architecture.md)
 - [Card content: sources, adding and verifying](docs/content.md)
+- [Deployment to GitHub Pages](docs/deployment.md)
