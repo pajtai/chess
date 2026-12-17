@@ -259,3 +259,12 @@ dialog .actions { justify-content: flex-end; }
   .levels { gap: 0.25rem; }
   .levels label { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
 }
+
+/* ---- Footer ---- */
+.site-footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.8125rem; display: grid; gap: 0.5rem; }
+.site-footer p { max-width: 42rem; }
+.offline summary { font-weight: 600; cursor: pointer; width: fit-content; }
+.offline summary:hover { color: var(--ink); }
+.offline[open] summary { margin-bottom: 0.5rem; }
+.offline p + p { margin-top: 0.5rem; }
+.site-footer .version { font-variant-numeric: tabular-nums; }

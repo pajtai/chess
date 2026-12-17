@@ -3,6 +3,7 @@ import { activeDeck, useStore } from './store.js';
 import Practice from './components/Practice.jsx';
 import Deck from './components/Deck.jsx';
 import Progress from './components/Progress.jsx';
+import Footer from './components/Footer.jsx';
 
 const VIEWS = [['practice', 'Practice'], ['deck', 'Deck'], ['progress', 'Progress']];
 
@@ -33,6 +34,7 @@ export default function App() {
         {view === 'deck' && <Deck store={store} deck={deck} practise={() => setView('practice')} />}
         {view === 'progress' && <Progress store={store} />}
       </main>
+      <Footer />
     </div>
   );
 }
