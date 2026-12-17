@@ -9,4 +9,4 @@ npm start     # opens http://localhost:5173
 
 Other commands: `npm test`, `npm run build`, `npm run preview`. Requires Node 20.19+ or 22.12+.
 
-Progress is kept in this browser's local storage. See [docs/architecture.md](docs/architecture.md) and [docs/content.md](docs/content.md).
+Progress is kept in this browser's local storage. The built app can be installed and works offline; see the footer's **Use offline** section. See [docs/architecture.md](docs/architecture.md), [docs/content.md](docs/content.md) and [docs/offline.md](docs/offline.md).
